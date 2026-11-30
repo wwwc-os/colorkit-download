@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="下载 ColorKit 1.1.0 Android 正式版。使用设计工作台预览色板、修正文字对比度、导出 CSS 变量。">
+  <link rel="canonical" href="https://wwwc-os.github.io/colorkit-download/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ColorKit 1.1.0 · 色彩实验室">
+  <meta property="og:description" content="用设计工作台预览配色、修正对比度并导出 CSS。">
+  <meta property="og:url" content="https://wwwc-os.github.io/colorkit-download/">
+  <meta property="og:image" content="https://wwwc-os.github.io/colorkit-download/assets/share-card-1.1.0.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ColorKit 1.1.0 Android 下载页的分享封面，展示设计工作台">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>ColorKit 1.1.0｜色彩实验室 · Android 下载</title>
+  <link rel="icon" href="assets/brand.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="wordmark" href="#main" aria-label="ColorKit 色彩实验室，回到首页">
+        <img src="assets/brand.png" width="42" height="42" alt="">
+        <span>ColorKit <small>色彩实验室</small></span>
+      </a>
+      <nav class="header-nav" aria-label="站点导航">
+        <a href="#preview">功能预览</a>
+        <a href="#install">安装指南</a>
+      </nav>
+      <button type="button" class="quiet-button share-button" data-open-share aria-haspopup="dialog" hidden>分享下载</button>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <a class="platform release-link" id="workbench-release" href="#preview"><span class="platform-mark" aria-hidden="true"></span> 1.1.0 更新 · 设计工作台</a>
+        <h1 id="hero-title">探索色彩灵感<span>从一张图片开始</span></h1>
+        <p class="intro">从照片提取颜色，在真实界面中预览配色。用设计工作台检查文字对比度，再把方案导出为 CSS。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="downloads/ColorKit-1.1.0.apk" download data-apk-download><span class="download-icon" aria-hidden="true"></span> 下载 Android APK</a>
+          <button class="button button-light desktop-scan" type="button" data-open-share aria-haspopup="dialog" hidden><span class="qr-mark" aria-hidden="true"></span> 手机扫码</button>
+          <a class="button button-light mobile-guide" href="#install">查看安装指南</a>
+        </div>
+        <p class="release-meta"><span>正式版</span><span>Android 8.0 及以上</span><span id="apk-size">1.9 MB</span></p>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-outer" aria-hidden="true"></div>
+        <div class="orbit orbit-inner" aria-hidden="true"></div>
+        <div class="fan" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <figure class="phone hero-phone">
+          <img src="assets/home.png" width="540" height="1200" alt="ColorKit 的 Android 首页，显示图片取色、配色生成、对比度检测和颜色转换">
+        </figure>
+        <div class="floating-palette" aria-hidden="true">
+          <div class="floating-colors"><span></span><span></span><span></span><span></span><span></span></div>
+          <span>#2D7DFF</span><span>#F7A8B5</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="preview" class="section" aria-labelledby="preview-title">
+      <div class="section-heading">
+        <h2 id="preview-title">从取色到设计</h2>
+        <p>切换功能，查看实际 App 界面。</p>
+      </div>
+      <div class="showcase">
+        <div class="feature-tabs" role="tablist" aria-label="功能预览">
+          <button id="tab-workbench" type="button" role="tab" aria-selected="true" aria-controls="panel-workbench"><span aria-hidden="true" class="tab-mark workbench-mark"></span>设计工作台</button>
+          <button id="tab-image" type="button" role="tab" aria-selected="false" aria-controls="panel-image" data-panel="image" tabindex="-1"><span aria-hidden="true" class="tab-mark image-mark"></span>图片取色</button>
+          <button id="tab-palette" type="button" role="tab" aria-selected="false" aria-controls="panel-palette" data-panel="palette" tabindex="-1"><span aria-hidden="true" class="tab-mark palette-mark"></span>色板编辑</button>
+          <button id="tab-tools" type="button" role="tab" aria-selected="false" aria-controls="panel-tools" data-panel="tools" tabindex="-1"><span aria-hidden="true" class="tab-mark tools-mark"></span>配色工具</button>
+        </div>
+        <div id="panel-workbench" class="feature-panel" role="tabpanel" aria-labelledby="tab-workbench" tabindex="0">
+          <div class="feature-copy">
+            <h3>把色板用到真实界面</h3>
+            <p>在色板编辑页打开「应用到设计」，给背景、文字、卡片和按钮等 7 个角色分配颜色。</p>
+            <ul class="release-features">
+              <li><strong>实时预览</strong> 选色后立即查看页面、卡片和按钮的搭配。</li>
+              <li><strong>对比度修正</strong> 检查 4 组文字组合，比较修正前后再应用。</li>
+              <li><strong>CSS 导出</strong> 将方案存入色板，也可复制、保存或分享 CSS 变量。</li>
+            </ul>
+            <a class="button button-light sample-css" href="downloads/ColorKit-workbench-example.css" download>下载示例 CSS</a>
+          </div>
+          <div class="feature-stage workbench-stage"><figure class="phone feature-phone"><img src="assets/workbench-1.1.0.png" width="720" height="1280" loading="lazy" alt="ColorKit 1.1.0 的设计工作台，显示实时界面预览和导出 CSS 按钮"></figure></div>
+        </div>
+        <div id="panel-image" class="feature-panel" role="tabpanel" aria-labelledby="tab-image" tabindex="0" hidden>
+          <div class="feature-copy">
+            <h3>找到照片里喜欢的颜色</h3>
+            <p>导入图片后自动提取主色和颜色占比，也可按住图片，用放大镜获取原图像素的 HEX 色值。</p>
+            <p class="sample-label">试试复制样例色值</p>
+            <div class="sample-swatches">
+              <button type="button" data-hex="#2D7DFF"><span style="--swatch:#2D7DFF"></span><code>#2D7DFF</code></button>
+              <button type="button" data-hex="#8EC7FF"><span style="--swatch:#8EC7FF"></span><code>#8EC7FF</code></button>
+              <button type="button" data-hex="#F8E4D1"><span style="--swatch:#F8E4D1"></span><code>#F8E4D1</code></button>
+              <button type="button" data-hex="#F7A8B5"><span style="--swatch:#F7A8B5"></span><code>#F7A8B5</code></button>
+            </div>
+          </div>
+          <div class="feature-stage image-stage"><figure class="phone feature-phone"><img src="assets/image-lab.png" width="450" height="1000" loading="lazy" alt="App 图片取色页，显示五个提取的颜色及占比"></figure></div>
+        </div>
+        <div id="panel-palette" class="feature-panel" role="tabpanel" aria-labelledby="tab-palette" tabindex="0" hidden>
+          <div class="feature-copy">
+            <h3>按你的顺序整理色板</h3>
+            <p>拖动调整颜色顺序，细调色相与饱和度。把常用色板留在设备上，或导出 PNG 和 TXT 分享给别人。</p>
+          </div>
+          <div class="feature-stage palette-stage"><figure class="phone feature-phone"><img src="assets/editor.png" width="450" height="1000" loading="lazy" alt="App 色板编辑页，显示可拖动的颜色和导出工具"></figure></div>
+        </div>
+        <div id="panel-tools" class="feature-panel" role="tabpanel" aria-labelledby="tab-tools" tabindex="0" hidden>
+          <div class="feature-copy">
+            <h3>搭配颜色，检查文字</h3>
+            <p>从一个主色生成五种类型的配色，用文字预览检查前景和背景的 WCAG 对比度，并转换 HEX、RGB、HSL 和 HSV。</p>
+          </div>
+          <div class="feature-stage tools-stage"><figure class="phone feature-phone"><img src="assets/home.png" width="540" height="1200" loading="lazy" alt="App 首页的快捷工具区"></figure></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section install" aria-labelledby="install-title">
+      <div class="install-heading">
+        <img src="assets/brand.png" alt="" width="53" height="53" loading="lazy">
+        <div><h2 id="install-title">安装 ColorKit</h2><p>请使用 Android 8.0 及以上的手机或平板。</p></div>
+      </div>
+      <ol class="install-steps">
+        <li><h3>下载 APK</h3><p>用 Android 设备打开此页面，点击下载。</p></li>
+        <li><h3>打开安装包</h3><p>在下载通知或浏览器的下载列表中，打开 <strong>ColorKit-1.1.0.apk</strong>。</p></li>
+        <li><h3>完成安装</h3><p>如果系统询问，按提示允许当前浏览器或文件管理器安装应用。完成后可关闭这项权限。</p></li>
+      </ol>
+      <div class="download-info">
+        <div class="release-card">
+          <h3>安装包信息</h3>
+          <dl>
+            <div><dt>版本</dt><dd>1.1.0 正式版</dd></div>
+            <div><dt>系统要求</dt><dd>Android 8.0 及以上</dd></div>
+            <div><dt>文件大小</dt><dd>1.9 MB</dd></div>
+          </dl>
+          <details class="checksum">
+            <summary>查看 SHA-256 校验值</summary>
+            <p>下载后可比对文件的校验值。</p>
+            <code id="apk-checksum">952e48ad1e7203af8f83c6266dc7c62bb48c07e55780103171008b0ccd85d76a</code>
+            <button id="copy-checksum" type="button" class="quiet-button" hidden>复制校验值</button>
+          </details>
+        </div>
+        <section class="install-help" aria-labelledby="install-help-title">
+          <h3 id="install-help-title">安装常见问题</h3>
+          <details>
+            <summary>正式版 1.0.0 可以直接升级吗？</summary>
+            <p>可以。打开 1.1.0 安装包并按系统提示更新。两个正式版使用同一签名，覆盖安装后原有色板会保留。</p>
+          </details>
+          <details>
+            <summary>在聊天应用里点下载没反应？</summary>
+            <p>从聊天窗口菜单选择「在浏览器打开」，或复制本页链接到手机的系统浏览器，再点击下载。</p>
+          </details>
+          <details>
+            <summary>提示已有应用或签名不匹配？</summary>
+            <p>如果装过早期调试版，请先在旧版中导出需要保留的色板，再卸载旧版并安装正式版。卸载会清除旧版保存在设备上的色板。</p>
+          </details>
+          <details>
+            <summary>iPhone 或电脑可以安装吗？</summary>
+            <p>此安装包适用于 Android。请把下载页链接发到 Android 设备，或用 Android 手机扫描分享窗口里的二维码。</p>
+          </details>
+        </section>
+      </div>
+      <a class="button button-dark final-download" href="downloads/ColorKit-1.1.0.apk" download data-apk-download><span class="download-icon" aria-hidden="true"></span> 下载 Android APK</a>
+    </section>
+  </main>
+
+  <footer class="site-footer page">
+    <span>ColorKit · 色彩实验室</span><a href="#main">返回顶部</a>
+  </footer>
+  <aside class="download-dock" id="mobile-download" aria-label="快速下载" hidden>
+    <div class="page download-dock-inner">
+      <div><strong>ColorKit</strong><small>Android · 1.1.0</small></div>
+      <a class="button button-dark" href="downloads/ColorKit-1.1.0.apk" download data-apk-download><span class="download-icon" aria-hidden="true"></span> 下载 APK</a>
+    </div>
+  </aside>
+  <div class="toast" id="notification" role="status" aria-live="polite" hidden></div>
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title" aria-describedby="share-hint">
+    <header class="share-dialog-heading">
+      <h2 id="share-title">分享 ColorKit 下载页</h2>
+      <form method="dialog"><button class="close-dialog" aria-label="关闭分享窗口">×</button></form>
+    </header>
+    <p id="share-hint">用 Android 手机扫码，即可打开下载页。</p>
+    <img class="share-qr" src="assets/download-qr.png" width="270" height="270" loading="lazy" alt="ColorKit 官方下载页二维码">
+    <label class="share-label" for="share-url">下载页链接</label>
+    <input id="share-url" type="url" value="https://wwwc-os.github.io/colorkit-download/" readonly>
+    <div class="share-actions">
+      <button class="button button-dark" type="button" id="copy-share-link">复制链接</button>
+      <a class="button button-light" href="assets/download-qr.png" download="ColorKit-download-QR.png">保存二维码</a>
+      <button class="button button-light" type="button" id="native-share" hidden>发送给朋友</button>
+    </div>
+    <p id="share-feedback" class="share-feedback" role="status"></p>
+  </dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-title">
+    <h2 id="copy-title">复制内容</h2>
+    <input id="copy-value" type="text" readonly aria-labelledby="copy-title">
+    <form method="dialog"><button class="button button-dark">完成</button></form>
+  </dialog>
+</body>
+</html>
